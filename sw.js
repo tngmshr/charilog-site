@@ -1,5 +1,5 @@
 // 暗号化公開版専用。開発用 sw.js は変更しない。
-const VERSION = '3211b220a70cf956e6c211beb4ffec8980c838d57c68ffc62e6c150ebef83dae';
+const VERSION = '055a2ec336d4b33800433d3d979c76c32fb4ed6e937ddf1e2b44fad19d6e558f';
 const BASE = self.registration.scope;
 const PREFIX = `charilog-locked:${encodeURIComponent(new URL(BASE).pathname)}:`;
 const SHELL = `${PREFIX}shell:${VERSION}`, APP = `${PREFIX}app:${VERSION}`;
